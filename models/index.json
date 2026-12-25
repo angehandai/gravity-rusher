@@ -22,7 +22,7 @@
     }
   },
   "runner-mira": {
-    "hash": "a46511cd1b940f4c",
+    "hash": "fd0250b2ccffe45a",
     "tris": 32000,
     "size": [
       0.8108493759342135,
@@ -32,7 +32,7 @@
     "forward": "+Z",
     "images": 5,
     "lite": {
-      "hash": "fcfaafdf357843a8",
+      "hash": "b9f777f592bee0ac",
       "tris": 23926,
       "size": [
         0.8108624889552629,
@@ -44,7 +44,7 @@
     }
   },
   "runner-vex": {
-    "hash": "70ae3c758041125c",
+    "hash": "d0ac8ee9f2627982",
     "tris": 92654,
     "size": [
       0.9385986732356504,

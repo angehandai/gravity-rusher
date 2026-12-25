@@ -1,0 +1,626 @@
+{
+  "deck": {
+    "group": "track",
+    "file": "deck.glb",
+    "hash": "346901fbe3fdfcd8",
+    "size": [
+      1.12,
+      0.019,
+      1.67
+    ],
+    "triangles": [
+      5398,
+      4898,
+      318
+    ],
+    "bytes": 900252
+  },
+  "cuff": {
+    "group": "hero",
+    "file": "cuff.glb",
+    "hash": "f53e07e1cbd6289a",
+    "size": [
+      0.087,
+      0.124,
+      0.042
+    ],
+    "triangles": [
+      6192,
+      2100,
+      580
+    ],
+    "bytes": 491196
+  },
+  "bullet": {
+    "group": "vehicle",
+    "file": "bullet.glb",
+    "hash": "fc6908b8dab32715",
+    "size": [
+      3.04,
+      3.03,
+      11
+    ],
+    "triangles": [
+      29795,
+      10175,
+      2060
+    ],
+    "bytes": 1518924
+  },
+  "crate": {
+    "group": "obstacle",
+    "file": "crate.glb",
+    "hash": "85ffa1d09850acdc",
+    "size": [
+      2,
+      1.22,
+      1.65
+    ],
+    "triangles": [
+      17498,
+      5748,
+      1190
+    ],
+    "bytes": 1615540
+  },
+  "carrier": {
+    "group": "track",
+    "file": "carrier.glb",
+    "hash": "1dea62c5f2da0f66",
+    "size": [
+      2.28,
+      2.72,
+      2.36
+    ],
+    "triangles": [
+      20952,
+      5400,
+      1245
+    ],
+    "bytes": 1563796
+  },
+  "bollard": {
+    "group": "track",
+    "file": "bollard.glb",
+    "hash": "c821c1ad2850b799",
+    "size": [
+      2.34,
+      2.86,
+      1.18
+    ],
+    "triangles": [
+      20994,
+      5400,
+      1250
+    ],
+    "bytes": 1521680
+  },
+  "gantry": {
+    "group": "track",
+    "file": "gantry.glb",
+    "hash": "9c567e7100c7df47",
+    "size": [
+      2.48,
+      1.53,
+      1.04
+    ],
+    "triangles": [
+      20990,
+      6288,
+      1206
+    ],
+    "bytes": 1550408
+  },
+  "mira-belt": {
+    "group": "hero",
+    "file": "mira-belt.glb",
+    "hash": "1d2cf3836ad78a4f",
+    "size": [
+      0.315,
+      0.148,
+      0.098
+    ],
+    "triangles": [
+      6500,
+      2300,
+      642
+    ],
+    "bytes": 617440
+  },
+  "tech-04": {
+    "group": "building",
+    "file": "tech-04.glb",
+    "hash": "912db658ac8d4b82",
+    "size": [
+      28,
+      27,
+      20
+    ],
+    "triangles": [
+      9996,
+      8860,
+      604
+    ],
+    "bytes": 806544
+  },
+  "office-01": {
+    "group": "building",
+    "file": "office-01.glb",
+    "hash": "d5ba4b88a2cd4c8d",
+    "size": [
+      20,
+      29,
+      14
+    ],
+    "triangles": [
+      9992,
+      6230,
+      604
+    ],
+    "bytes": 761104
+  },
+  "office-06": {
+    "group": "building",
+    "file": "office-06.glb",
+    "hash": "2d366b0a0560c1b2",
+    "size": [
+      21,
+      23,
+      17
+    ],
+    "triangles": [
+      9993,
+      5057,
+      609
+    ],
+    "bytes": 764472
+  },
+  "tech-02": {
+    "group": "building",
+    "file": "tech-02.glb",
+    "hash": "5711e6c553d91e3d",
+    "size": [
+      37,
+      57,
+      20
+    ],
+    "triangles": [
+      9995,
+      6483,
+      597
+    ],
+    "bytes": 754400
+  },
+  "retail-03": {
+    "group": "building",
+    "file": "retail-03.glb",
+    "hash": "4b97c66f4702d7a8",
+    "size": [
+      37,
+      24,
+      21
+    ],
+    "triangles": [
+      9998,
+      8182,
+      604
+    ],
+    "bytes": 777924
+  },
+  "apartment-02": {
+    "group": "building",
+    "file": "apartment-02.glb",
+    "hash": "d10303edb7d27981",
+    "size": [
+      23,
+      54,
+      17
+    ],
+    "triangles": [
+      9990,
+      6754,
+      609
+    ],
+    "bytes": 758168
+  },
+  "factory-01": {
+    "group": "building",
+    "file": "factory-01.glb",
+    "hash": "cb510cd93f3c04a4",
+    "size": [
+      31,
+      23,
+      17
+    ],
+    "triangles": [
+      9998,
+      9336,
+      604
+    ],
+    "bytes": 799244
+  },
+  "landmark-01": {
+    "group": "building",
+    "file": "landmark-01.glb",
+    "hash": "541e758fcf54c025",
+    "size": [
+      29,
+      105,
+      27
+    ],
+    "triangles": [
+      9999,
+      9403,
+      601
+    ],
+    "bytes": 850812
+  },
+  "sedan": {
+    "group": "vehicle",
+    "file": "sedan.glb",
+    "hash": "9cd04fe30df42329",
+    "size": [
+      1.86,
+      1.48,
+      4.75
+    ],
+    "triangles": [
+      6492,
+      3332,
+      361
+    ],
+    "bytes": 384872
+  },
+  "taxi": {
+    "group": "vehicle",
+    "file": "taxi.glb",
+    "hash": "61439f2e77e2035b",
+    "size": [
+      1.86,
+      1.59,
+      4.65
+    ],
+    "triangles": [
+      6499,
+      2369,
+      366
+    ],
+    "bytes": 365552
+  },
+  "bus": {
+    "group": "vehicle",
+    "file": "bus.glb",
+    "hash": "e08cf6d5b46d317b",
+    "size": [
+      2.5,
+      3.28,
+      12
+    ],
+    "triangles": [
+      6489,
+      4569,
+      380
+    ],
+    "bytes": 451084
+  },
+  "truck": {
+    "group": "vehicle",
+    "file": "truck.glb",
+    "hash": "226914f904002f9f",
+    "size": [
+      2.2,
+      3.2,
+      6.2
+    ],
+    "triangles": [
+      6938,
+      6694,
+      370
+    ],
+    "bytes": 502148
+  },
+  "suv": {
+    "group": "vehicle",
+    "file": "suv.glb",
+    "hash": "0ffbd8590571709f",
+    "size": [
+      1.94,
+      1.72,
+      4.84
+    ],
+    "triangles": [
+      6495,
+      3335,
+      373
+    ],
+    "bytes": 392388
+  },
+  "curb": {
+    "group": "track",
+    "file": "curb.glb",
+    "hash": "667b73fe5c1cdf04",
+    "size": [
+      0.49,
+      0.21,
+      2.86
+    ],
+    "triangles": [
+      5398,
+      4226,
+      324
+    ],
+    "bytes": 685760
+  },
+  "greave": {
+    "group": "hero",
+    "file": "greave.glb",
+    "hash": "1a1242ec1857207e",
+    "size": [
+      0.111,
+      0.155,
+      0.062
+    ],
+    "triangles": [
+      8003,
+      7789,
+      569
+    ],
+    "bytes": 597796
+  },
+  "heel": {
+    "group": "hero",
+    "file": "heel.glb",
+    "hash": "25882c659f7d59b5",
+    "size": [
+      0.144,
+      0.163,
+      0.334
+    ],
+    "triangles": [
+      13192,
+      4596,
+      1300
+    ],
+    "bytes": 1077268
+  },
+  "rotor": {
+    "group": "obstacle",
+    "file": "rotor.glb",
+    "hash": "601f20bd6521a734",
+    "size": [
+      2.15,
+      1.34,
+      1.49
+    ],
+    "triangles": [
+      15199,
+      4999,
+      1310
+    ],
+    "bytes": 1032952
+  },
+  "cutter": {
+    "group": "vehicle",
+    "file": "cutter.glb",
+    "hash": "75f6914afb6ec765",
+    "size": [
+      3.68,
+      5.58,
+      11.5
+    ],
+    "triangles": [
+      18298,
+      5380,
+      1036
+    ],
+    "bytes": 1230748
+  },
+  "ram": {
+    "group": "obstacle",
+    "file": "ram.glb",
+    "hash": "eb6af1e11369007c",
+    "size": [
+      0.336,
+      1.28,
+      0.197
+    ],
+    "triangles": [
+      5400,
+      1700,
+      408
+    ],
+    "bytes": 376576
+  },
+  "pier": {
+    "group": "building",
+    "file": "pier.glb",
+    "hash": "6066423201f6c0c0",
+    "size": [
+      22,
+      53,
+      20
+    ],
+    "triangles": [
+      12197,
+      9773,
+      888
+    ],
+    "bytes": 1087060
+  },
+  "crown": {
+    "group": "building",
+    "file": "crown.glb",
+    "hash": "7ab59914852ffa93",
+    "size": [
+      21,
+      58,
+      21
+    ],
+    "triangles": [
+      12195,
+      7673,
+      932
+    ],
+    "bytes": 1103040
+  },
+  "lift": {
+    "group": "building",
+    "file": "lift.glb",
+    "hash": "99557f0ea4d997e8",
+    "size": [
+      7.6,
+      18.9,
+      22
+    ],
+    "triangles": [
+      12184,
+      10984,
+      906
+    ],
+    "bytes": 1066052
+  },
+  "gardens": {
+    "group": "building",
+    "file": "gardens.glb",
+    "hash": "e5675ec3803c2003",
+    "size": [
+      24,
+      42,
+      22
+    ],
+    "triangles": [
+      12198,
+      10174,
+      938
+    ],
+    "bytes": 1101480
+  },
+  "docklight": {
+    "group": "track",
+    "file": "docklight.glb",
+    "hash": "352c21d1e670a351",
+    "size": [
+      0.319,
+      0.315,
+      0.427
+    ],
+    "triangles": [
+      3800,
+      1148,
+      340
+    ],
+    "bytes": 305636
+  },
+  "beacon": {
+    "group": "building",
+    "file": "beacon.glb",
+    "hash": "8778b7cea8fafcc0",
+    "size": [
+      7.3,
+      33.1,
+      7.3
+    ],
+    "triangles": [
+      12194,
+      4182,
+      926
+    ],
+    "bytes": 675044
+  },
+  "coach": {
+    "group": "vehicle",
+    "file": "coach.glb",
+    "hash": "979c56f90a2c6412",
+    "size": [
+      3.04,
+      3.03,
+      12.45
+    ],
+    "triangles": [
+      18796,
+      5588,
+      1436
+    ],
+    "bytes": 1486992
+  },
+  "freight": {
+    "group": "vehicle",
+    "file": "freight.glb",
+    "hash": "e19c6131c30ddb87",
+    "size": [
+      6.72,
+      12.9,
+      42
+    ],
+    "triangles": [
+      18236,
+      6184,
+      1041
+    ],
+    "bytes": 1022464
+  },
+  "drum": {
+    "group": "obstacle",
+    "file": "drum.glb",
+    "hash": "f599dbe61eaa462a",
+    "size": [
+      2,
+      0.91,
+      0.91
+    ],
+    "triangles": [
+      10494,
+      3150,
+      748
+    ],
+    "bytes": 693872
+  },
+  "coil": {
+    "group": "obstacle",
+    "file": "coil.glb",
+    "hash": "2d50b6af59083b06",
+    "size": [
+      0.316,
+      1,
+      0.466
+    ],
+    "triangles": [
+      5400,
+      1596,
+      450
+    ],
+    "bytes": 454448
+  },
+  "hotel": {
+    "group": "building",
+    "file": "hotel.glb",
+    "hash": "e2c04682b6c2ee4f",
+    "size": [
+      26,
+      55,
+      24
+    ],
+    "triangles": [
+      12196,
+      7624,
+      914
+    ],
+    "bytes": 1123940
+  },
+  "fan": {
+    "group": "obstacle",
+    "file": "fan.glb",
+    "hash": "c6ba86ff7f790ed7",
+    "size": [
+      0.704,
+      0.704,
+      0.08
+    ],
+    "triangles": [
+      6495,
+      1799,
+      428
+    ],
+    "bytes": 449676
+  }
+}

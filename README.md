@@ -13,4 +13,4 @@ Race along the floor, walls and ceiling above Tide Harbor. Collect energy and av
 
 Touch controls are available on mobile. Switch between English, 简体中文 and 日本語 in Settings.
 
-This repository hosts the web build of version 2.5.0. Third-party notices are included as text files in this repository.
+This repository hosts the web build of version 2.5.3. Third-party notices are included as text files in this repository.
